@@ -10,7 +10,9 @@ import com.jetbrains.php.lang.psi.elements.StringLiteralExpression
 import com.jetbrains.php.lang.psi.elements.impl.MethodReferenceImpl
 import com.jetbrains.php.lang.psi.resolve.types.PhpType
 import com.pestphp.pest.features.customExpectations.toMethod
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class PestCustomExpectationSymbolDeclarationProvider : PsiSymbolDeclarationProvider {
     override fun getDeclarations(element: PsiElement, offsetInElement: Int): Collection<PsiSymbolDeclaration> {
         val possibleExtensionName = element as? StringLiteralExpression ?: return emptyList()

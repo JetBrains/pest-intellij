@@ -17,10 +17,12 @@ import com.pestphp.pest.features.parallel.createPestParallelDurationListener
 import com.pestphp.pest.isPestTestReference
 import com.pestphp.pest.notifications.OutdatedNotification
 import com.pestphp.pest.toPestTestRegex
+import org.jetbrains.annotations.ApiStatus
 
 /**
  * Adds support for rerunning failed tests
  */
+@ApiStatus.Internal
 class PestRerunFailedTestsAction(
     componentContainer: ComponentContainer,
     properties: SMTRunnerConsoleProperties

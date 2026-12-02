@@ -6,7 +6,9 @@ import com.intellij.psi.PsiReferenceRegistrar
 import com.jetbrains.php.lang.psi.elements.ParameterList
 import com.jetbrains.php.lang.psi.elements.StringLiteralExpression
 import com.jetbrains.php.lang.psi.elements.impl.MethodReferenceImpl
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class ConfigurationReferenceContributor : PsiReferenceContributor() {
     override fun registerReferenceProviders(registrar: PsiReferenceRegistrar) {
         registrar.registerReferenceProvider(

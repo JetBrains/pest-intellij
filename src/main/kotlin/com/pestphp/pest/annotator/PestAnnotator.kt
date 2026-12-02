@@ -6,7 +6,9 @@ import com.intellij.lang.annotation.Annotator
 import com.intellij.psi.PsiElement
 import com.intellij.psi.PsiFile
 import com.jetbrains.php.lang.psi.resolve.types.PhpParameterBasedTypeProvider
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class PestAnnotator: Annotator, HighlightRangeExtension {
     override fun annotate(element: PsiElement, holder: AnnotationHolder) {
         if (PhpParameterBasedTypeProvider.isMeta(holder.currentAnnotationSession.file)) return

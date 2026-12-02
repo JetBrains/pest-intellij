@@ -3,7 +3,9 @@ package com.pestphp.pest
 import com.intellij.execution.configurations.ConfigurationType
 import com.jetbrains.php.testFramework.PhpTestFrameworkComposerConfig
 import com.pestphp.pest.configuration.PEST_RUN_CONFIGURATION_TYPE
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class PestComposerConfig : PhpTestFrameworkComposerConfig(PEST_FRAMEWORK_TYPE, PACKAGE, RELATIVE_PATH) {
     override fun getDefaultConfigName(): String {
         return "phpunit.xml"

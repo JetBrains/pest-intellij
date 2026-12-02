@@ -12,7 +12,9 @@ import com.jetbrains.php.lang.psi.elements.impl.MethodReferenceImpl
 import com.jetbrains.php.lang.psi.visitors.PhpElementVisitor
 import com.pestphp.pest.PestBundle
 import com.pestphp.pest.getPestTests
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class InvalidDatasetReferenceInspection : PhpInspection() {
     override fun buildVisitor(holder: ProblemsHolder, isOnTheFly: Boolean): PsiElementVisitor {
         return object : PhpElementVisitor() {

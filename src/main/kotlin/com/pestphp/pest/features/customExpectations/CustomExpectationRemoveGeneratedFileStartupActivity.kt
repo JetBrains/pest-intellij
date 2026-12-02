@@ -14,7 +14,9 @@ import com.jetbrains.php.composer.lib.ComposerLibraryServiceFactory
 import com.pestphp.pest.PestPluginDisposable
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class CustomExpectationRemoveGeneratedFileStartupActivity : ProjectActivity {
     override suspend fun execute(project: Project) {
         val composerDataService = ComposerDataService.getInstance(project)

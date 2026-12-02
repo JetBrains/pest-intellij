@@ -21,7 +21,9 @@ import com.pestphp.pest.isPestConfigurationFile
 import com.pestphp.pest.isPestEnabled
 import com.pestphp.pest.isPestTestFile
 import com.pestphp.pest.isPestTestReference
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class PestRunConfigurationProducer : PhpTestConfigurationProducer<PestRunConfiguration>(
     VALIDATOR,
     FILE_TO_SCOPE,

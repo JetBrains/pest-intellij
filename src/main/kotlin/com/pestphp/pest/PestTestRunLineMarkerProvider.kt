@@ -11,10 +11,12 @@ import com.jetbrains.php.lang.psi.PhpPsiUtil
 import com.jetbrains.php.lang.psi.elements.FunctionReference
 import com.jetbrains.php.lang.psi.elements.Statement
 import com.jetbrains.php.lang.psi.elements.impl.FunctionReferenceImpl
+import org.jetbrains.annotations.ApiStatus
 
 /**
  * Adds markers on the line on the left side for running a pest specific pest test.
  */
+@ApiStatus.Internal
 class PestTestRunLineMarkerProvider : RunLineMarkerContributor() {
     override fun getInfo(leaf: PsiElement): Info? {
         if (!leaf.containingFile.isPestTestFile(isSmart = true)) {

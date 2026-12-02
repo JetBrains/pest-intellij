@@ -6,10 +6,12 @@ import com.intellij.psi.PsiReferenceRegistrar
 import com.jetbrains.php.lang.psi.elements.ParameterList
 import com.jetbrains.php.lang.psi.elements.StringLiteralExpression
 import com.jetbrains.php.lang.psi.elements.impl.MethodReferenceImpl
+import org.jetbrains.annotations.ApiStatus
 
 /**
  * Used to register all dataset reference provider
  */
+@ApiStatus.Internal
 class DatasetReferenceContributor : PsiReferenceContributor() {
     override fun registerReferenceProviders(registrar: PsiReferenceRegistrar) {
         registrar.registerReferenceProvider(

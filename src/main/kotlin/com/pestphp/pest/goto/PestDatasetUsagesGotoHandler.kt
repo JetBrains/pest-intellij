@@ -13,6 +13,7 @@ import com.jetbrains.php.lang.psi.elements.StringLiteralExpression
 import com.jetbrains.php.lang.psi.elements.impl.FunctionReferenceImpl
 import com.pestphp.pest.features.datasets.isDatasetCall
 import com.pestphp.pest.features.datasets.isPestDatasetFunction
+import org.jetbrains.annotations.ApiStatus
 
 fun getDatasetUsages(literal: StringLiteralExpression): Array<PsiElement>? {
     val function = literal.parent?.parent as? FunctionReferenceImpl ?: return null
@@ -46,6 +47,7 @@ fun getDatasetUsages(literal: StringLiteralExpression): Array<PsiElement>? {
     return result.toTypedArray()
 }
 
+@ApiStatus.Internal
 class PestDatasetUsagesGotoHandler : GotoDeclarationHandler {
     override fun getGotoDeclarationTargets(
         sourceElement: PsiElement?,

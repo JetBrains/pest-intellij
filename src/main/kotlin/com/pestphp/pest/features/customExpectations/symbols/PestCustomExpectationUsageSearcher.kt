@@ -17,7 +17,9 @@ import com.intellij.util.Query
 import com.jetbrains.php.lang.PhpLanguage
 import com.jetbrains.php.lang.psi.PhpPsiUtil
 import com.jetbrains.php.lang.psi.elements.MethodReference
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class PestCustomExpectationUsageSearcher : UsageSearcher {
     override fun collectSearchRequests(parameters: UsageSearchParameters): Collection<Query<out Usage>> {
         val targetSymbol = parameters.target as? PestCustomExpectationSymbol ?: return emptyList()

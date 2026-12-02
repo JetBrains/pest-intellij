@@ -10,8 +10,10 @@ import com.jetbrains.php.lang.psi.PhpFile
 import com.pestphp.pest.features.datasets.isIndexedPestDatasetFile
 import com.pestphp.pest.features.datasets.isPestDatasetFileCandidate
 import com.pestphp.pest.indexers.isPestTestFileCandidate
+import org.jetbrains.annotations.ApiStatus
 import javax.swing.Icon
 
+@ApiStatus.Internal
 class PestIconProvider : FileIconProvider {
     override fun getIcon(vFile: VirtualFile, flags: Int, project: Project?): Icon? {
         if (project == null || DumbService.isDumb(project)) return null

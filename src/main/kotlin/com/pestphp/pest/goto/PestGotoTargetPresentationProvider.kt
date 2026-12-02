@@ -7,7 +7,9 @@ import com.intellij.psi.PsiElement
 import com.pestphp.pest.PestIcons
 import com.pestphp.pest.getPestTestName
 import com.pestphp.pest.isPestTestReference
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class PestGotoTargetPresentationProvider: GotoTargetPresentationProvider {
     override fun getTargetPresentation(element: PsiElement, differentNames: Boolean): TargetPresentation? {
         if (element.isPestTestReference()) {

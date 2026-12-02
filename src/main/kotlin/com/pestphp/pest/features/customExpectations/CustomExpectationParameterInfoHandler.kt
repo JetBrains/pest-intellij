@@ -20,7 +20,9 @@ import com.jetbrains.php.lang.psi.elements.impl.MethodReferenceImpl
 import com.pestphp.pest.features.customExpectations.generators.Parameter
 import com.pestphp.pest.features.customExpectations.symbols.PestCustomExpectationReference
 import com.pestphp.pest.features.customExpectations.symbols.PestCustomExpectationSymbol
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class CustomExpectationParameterInfoHandler : ParameterInfoHandlerWithTabActionSupport<FunctionReference, List<Parameter>, PsiElement> {
     override fun findElementForParameterInfo(context: CreateParameterInfoContext): FunctionReference? {
         val methodReference =

@@ -8,10 +8,12 @@ import com.intellij.openapi.util.text.TextWithMnemonic
 import com.intellij.openapi.wm.ToolWindowId
 import com.jetbrains.php.PhpIcons
 import com.pestphp.pest.PestBundle
+import org.jetbrains.annotations.ApiStatus
 import org.jetbrains.annotations.Nls
 import org.jetbrains.annotations.NonNls
 import javax.swing.Icon
 
+@ApiStatus.Internal
 class PestParallelTestExecutor : Executor() {
     companion object {
         const val EXECUTOR_ID: @NonNls String = "PestParallelTestExecutor"

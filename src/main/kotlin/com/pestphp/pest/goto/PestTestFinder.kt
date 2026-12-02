@@ -17,7 +17,9 @@ import com.pestphp.pest.getPestTests
 import com.pestphp.pest.indexers.key
 import com.pestphp.pest.inspections.convertTestNameToSentenceCase
 import com.pestphp.pest.isPestTestFile
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class PestTestFinder : TestFinder {
     /**
      * @return methods if the given element is a psi child of Pest function call,

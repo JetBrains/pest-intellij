@@ -30,11 +30,13 @@ import com.pestphp.pest.configuration.PestRunConfiguration
 import com.pestphp.pest.configuration.PestVersionDetector
 import com.pestphp.pest.PEST_FRAMEWORK_TYPE
 import com.pestphp.pest.statistics.PestUsagesCollector
+import org.jetbrains.annotations.ApiStatus
 
 private val PEST_PARALLEL_ARGUMENTS_LEGACY = listOf("--parallel", "--log-teamcity", "php://stdout")
 private val PEST_PARALLEL_ARGUMENTS = listOf("--parallel")
 private val PEST_PARALLEL_VIA_PARATEST_FROM_VERSION = Version(4, 6, 0)
 
+@ApiStatus.Internal
 class PestParallelProgramRunner : GenericProgramRunner<RunnerSettings>() {
     companion object {
         const val RUNNER_ID: String = "PestParallelRunner"

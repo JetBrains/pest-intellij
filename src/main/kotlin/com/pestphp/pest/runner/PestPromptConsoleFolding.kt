@@ -6,7 +6,9 @@ import com.intellij.ide.DataManager
 import com.intellij.openapi.actionSystem.ExecutionDataKeys
 import com.intellij.openapi.project.Project
 import com.pestphp.pest.configuration.PEST_RUN_CONFIGURATION_TYPE
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class PestPromptConsoleFolding : ConsoleFolding() {
 
     override fun isEnabledForConsole(consoleView: ConsoleView): Boolean {

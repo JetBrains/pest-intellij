@@ -12,9 +12,11 @@ import com.intellij.openapi.project.DumbAwareAction
 import com.intellij.openapi.util.TextRange
 import com.pestphp.pest.PestBundle
 import com.pestphp.pest.configuration.PEST_RUN_CONFIGURATION_TYPE
+import org.jetbrains.annotations.ApiStatus
 import java.io.IOException
 import java.nio.charset.StandardCharsets
 
+@ApiStatus.Internal
 class PestPressToContinueAction : DumbAwareAction() {
 
     override fun getActionUpdateThread(): ActionUpdateThread {

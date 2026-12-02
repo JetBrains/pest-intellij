@@ -11,9 +11,11 @@ import com.intellij.ui.dsl.builder.panel
 import com.jetbrains.php.phpunit.coverage.PhpUnitCoverageEngine.CoverageEngine
 import com.jetbrains.php.testFramework.run.PhpTestRunConfigurationEditor
 import com.pestphp.pest.PestBundle
+import org.jetbrains.annotations.ApiStatus
 import java.lang.reflect.InvocationTargetException
 import javax.swing.JComponent
 
+@ApiStatus.Internal
 class PestTestRunConfigurationEditor(
     private val parentEditor: PhpTestRunConfigurationEditor,
     settings: PestRunConfiguration

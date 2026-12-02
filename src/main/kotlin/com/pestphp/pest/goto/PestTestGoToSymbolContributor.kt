@@ -14,10 +14,12 @@ import com.pestphp.pest.PestIcons
 import com.pestphp.pest.getPestTestName
 import com.pestphp.pest.getPestTests
 import com.pestphp.pest.indexers.key
+import org.jetbrains.annotations.ApiStatus
 
 /**
  * Adds support for navigating to pest tests via the symbol searching
  */
+@ApiStatus.Internal
 class PestTestGoToSymbolContributor : ChooseByNameContributor {
     override fun getNames(project: Project, includeNonProjectItems: Boolean): Array<String> {
         val index = FileBasedIndex.getInstance()

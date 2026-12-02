@@ -6,11 +6,13 @@ import com.intellij.openapi.editor.Editor
 import com.intellij.psi.PsiElement
 import com.jetbrains.php.lang.psi.PhpFile
 import com.pestphp.pest.getTopLevelPestTests
+import org.jetbrains.annotations.ApiStatus
 
 /**
  * Extends the structure view, so we can include all
  * the pest tests in it.
  */
+@ApiStatus.Internal
 class PestStructureViewExtension : StructureViewExtension {
     override fun getType(): Class<out PsiElement> {
         return PhpFile::class.java

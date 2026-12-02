@@ -12,9 +12,11 @@ import com.intellij.openapi.project.Project
 import com.jetbrains.php.lang.psi.elements.impl.MethodReferenceImpl
 import com.jetbrains.php.lang.psi.resolve.types.PhpType
 import com.pestphp.pest.features.customExpectations.symbols.PestCustomExpectationReferenceProvider.Companion.PEST_EXPECTATION
+import org.jetbrains.annotations.ApiStatus
 
 val PEST_EXPECTATION_TYPE: PhpType = PhpType.from(PEST_EXPECTATION)
 
+@ApiStatus.Internal
 class PestCustomExpectationReferenceProvider : PsiSymbolReferenceProvider {
     companion object {
         const val PEST_EXPECTATION: String = "\\Pest\\Expectation"

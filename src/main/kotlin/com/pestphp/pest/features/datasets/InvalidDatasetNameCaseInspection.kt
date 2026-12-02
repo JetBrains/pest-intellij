@@ -19,7 +19,9 @@ import com.pestphp.pest.getRootPhpPsiElements
 import com.pestphp.pest.goto.getDatasetUsages
 import com.pestphp.pest.inspections.convertTestNameToSentenceCase
 import com.pestphp.pest.inspections.isInvalidNameCase
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class InvalidDatasetNameCaseInspection : PhpInspection() {
     override fun buildVisitor(holder: ProblemsHolder, isOnTheFly: Boolean): PsiElementVisitor {
         return object : PhpElementVisitor() {
