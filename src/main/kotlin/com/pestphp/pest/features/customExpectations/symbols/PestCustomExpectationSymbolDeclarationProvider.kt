@@ -1,5 +1,3 @@
-@file:Suppress("UnstableApiUsage")
-
 package com.pestphp.pest.features.customExpectations.symbols
 
 import com.intellij.model.psi.PsiSymbolDeclaration

@@ -24,14 +24,13 @@ class InvalidDatasetReferenceInspection : PhpInspection() {
                 // Get all shared datasets
                 val fileBasedIndex = FileBasedIndex.getInstance()
                 val sharedDatasets = fileBasedIndex.getAllKeys(key, file.project)
-                    .map {
+                    .flatMap {
                         fileBasedIndex.getValues(
                           key,
                           it,
                           GlobalSearchScope.projectScope(file.project)
                         )
                     }
-                    .flatten()
                     .flatten()
 
                 file.getPestTests()

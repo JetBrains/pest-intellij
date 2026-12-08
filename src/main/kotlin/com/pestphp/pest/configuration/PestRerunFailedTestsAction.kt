@@ -53,7 +53,7 @@ class PestRerunFailedTestsAction(
                 val clone: PestRunConfiguration = peerRunConfiguration.clone() as PestRunConfiguration
 
                 // If there are no failed tests found, it's prob.
-                // because it's an pest version before the new printer
+                // because it's a Pest version before the new printer
                 if (failed.isEmpty()) {
                     OutdatedNotification().notify(
                         project,

@@ -37,8 +37,7 @@ class PestFailedLineManager(
                 .asSequence()
                 .filterNotNull()
                 .filter { recordLocationUrl -> isLocationUrlWithNamedDatasetValue(recordLocationUrl, testLocationUrl) }
-                .map { recordLocationUrl -> TestStateStorage.getInstance(project).getState(recordLocationUrl) }
-                .filterNotNull()
+                .mapNotNull { recordLocationUrl -> TestStateStorage.getInstance(project).getState(recordLocationUrl) }
                 .filter { record -> record.failedLine != -1 }
                 .toList()
 

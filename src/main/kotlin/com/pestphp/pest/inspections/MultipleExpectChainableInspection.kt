@@ -16,7 +16,7 @@ class MultipleExpectChainableInspection : PhpInspection() {
             override fun visitPhpGroupStatement(groupStatement: GroupStatement) {
                 var counter = 1
                 groupStatement.statements
-                    .filterIsInstance(Statement::class.java)
+                    .filterIsInstance<Statement>()
                     .groupBy {
                         val methodReference = it.firstPsiChild as? MethodReference
                         if (methodReference?.text?.startsWith("expect") != true || !methodReference.type.isExpectation(holder.project)) {

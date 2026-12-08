@@ -124,14 +124,14 @@ class PestRunConfiguration(project: Project, factory: ConfigurationFactory) : Ph
     override fun suggestedName(): String? {
         val runner = this.settings.runnerSettings
         return when (val scope = runner.scope) {
-            PhpTestRunnerSettings.Scope.Directory -> PathUtil.getFileName(StringUtil.notNullize(runner.directoryPath))
-            PhpTestRunnerSettings.Scope.File -> PathUtil.getFileName(StringUtil.notNullize(runner.filePath))
+            PhpTestRunnerSettings.Scope.Directory -> PathUtil.getFileName(runner.directoryPath.orEmpty())
+            PhpTestRunnerSettings.Scope.File -> PathUtil.getFileName(runner.filePath.orEmpty())
             PhpTestRunnerSettings.Scope.Method -> {
-                val file = PathUtil.getFileName(StringUtil.notNullize(runner.filePath))
-                "$file::${PestTestId.presentableOf(StringUtil.notNullize(runner.methodName))}"
+                val file = PathUtil.getFileName(runner.filePath.orEmpty())
+                "$file::${PestTestId.presentableOf(runner.methodName.orEmpty())}"
             }
             PhpTestRunnerSettings.Scope.ConfigurationFile -> PathUtil.getFileName(
-                StringUtil.notNullize(runner.configurationFilePath)
+                runner.configurationFilePath.orEmpty()
             )
             else -> {
                 assert(false) { "Unknown scope: $scope" }

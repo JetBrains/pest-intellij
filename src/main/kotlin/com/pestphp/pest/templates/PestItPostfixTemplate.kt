@@ -20,7 +20,7 @@ class PestItPostfixTemplate : PhpStringBasedPostfixTemplate(
     }
 
     override fun getTemplateString(element: PsiElement): String {
-        val dollar = "$";
+        val dollar = "$"
 
         return """
             it(${dollar}${EXPR}${dollar}, function() {

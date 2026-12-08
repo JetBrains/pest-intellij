@@ -1,5 +1,3 @@
-@file:Suppress("UnstableApiUsage")
-
 package com.pestphp.pest.completion
 
 import com.intellij.codeInsight.AutoPopupController

@@ -30,7 +30,7 @@ class ChangeMultipleExpectCallsToChainableQuickFix : LocalQuickFix {
             replaceExpectCall = expectCall
         }
 
-        // Loop over all the next statement and merge together to one expect cal..
+        // Loop over all the next statements and merge them into one expect call.
         var nextSibling = statement.nextPsiSibling as? Statement
         while (nextSibling != null) {
             val siblingMethodReference = nextSibling.firstPsiChild as? MethodReference ?: break

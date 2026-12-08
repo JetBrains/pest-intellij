@@ -32,7 +32,7 @@ class Parameter(val name: String, val returnType: PhpType, val defaultValue: Str
     override fun hashCode(): Int {
         var result = name.hashCode()
         result = 31 * result + returnType.toString().hashCode()
-        result = 31 * result + (defaultValue?.hashCode() ?: 0)
+        result = 31 * result + defaultValue.hashCode()
         return result
     }
 }

@@ -1,5 +1,3 @@
-@file:Suppress("UnstableApiUsage")
-
 package com.pestphp.pest.features.customExpectations
 
 import com.intellij.lang.parameterInfo.CreateParameterInfoContext
