@@ -47,16 +47,6 @@ f:com.pestphp.pest.PestNamingUtilKt
 - sf:toPestFqn(com.intellij.psi.PsiElement):java.util.List
 - sf:toPestTestRegex(com.intellij.psi.PsiElement,java.lang.String):java.lang.String
 - sf:toPestTestRegex(java.lang.String,java.lang.String,java.lang.String,com.jetbrains.php.util.pathmapper.PhpPathMapper,Z):java.lang.String
-f:com.pestphp.pest.PestPluginDisposable
-- com.intellij.openapi.Disposable
-- sf:Companion:com.pestphp.pest.PestPluginDisposable$Companion
-- <init>():V
-- dispose():V
-- sf:getInstance():com.intellij.openapi.Disposable
-- sf:getInstance(com.intellij.openapi.project.Project):com.intellij.openapi.Disposable
-f:com.pestphp.pest.PestPluginDisposable$Companion
-- f:getInstance():com.intellij.openapi.Disposable
-- f:getInstance(com.intellij.openapi.project.Project):com.intellij.openapi.Disposable
 f:com.pestphp.pest.PestSettings
 - com.intellij.openapi.components.PersistentStateComponent
 - sf:Companion:com.pestphp.pest.PestSettings$Companion

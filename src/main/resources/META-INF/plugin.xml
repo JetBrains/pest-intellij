@@ -77,7 +77,6 @@
         <configurationType implementation="com.pestphp.pest.configuration.PestRunConfigurationType"/>
         <runConfigurationProducer implementation="com.pestphp.pest.configuration.PestRunConfigurationProducer"/>
         <fileIconProvider implementation="com.pestphp.pest.PestIconProvider" order="before PhpFileIconProvider"/>
-        <postStartupActivity implementation="com.pestphp.pest.features.customExpectations.CustomExpectationRemoveGeneratedFileStartupActivity"/>
         <testFinder implementation="com.pestphp.pest.goto.PestTestFinder"/>
         <gotoTargetPresentationProvider implementation="com.pestphp.pest.goto.PestGotoTargetPresentationProvider"/>
         <fileBasedIndex implementation="com.pestphp.pest.indexers.PestTestIndex"/>
