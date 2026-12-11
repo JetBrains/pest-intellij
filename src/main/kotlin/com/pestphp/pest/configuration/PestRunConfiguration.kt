@@ -41,6 +41,7 @@ import com.pestphp.pest.getPestTestName
 import com.pestphp.pest.getPestTests
 import com.pestphp.pest.PEST_FRAMEWORK_TYPE
 import com.pestphp.pest.runner.PestConsoleProperties
+import org.jetbrains.annotations.ApiStatus
 import java.util.EnumMap
 import kotlin.io.path.Path
 
@@ -150,6 +151,7 @@ class PestRunConfiguration(project: Project, factory: ConfigurationFactory) : Ph
         return if (name.length < ACTION_NAME_MAX_LENGTH) name else name.substring(0, ACTION_NAME_MAX_LENGTH) + "..."
     }
 
+    @ApiStatus.Internal
     fun applyTestArguments(command: PhpCommandSettings, coverageArguments: List<String>) {
         val config = PhpTestFrameworkSettingsManager.getInstance(project)
             .getOrCreateByInterpreter(PEST_FRAMEWORK_TYPE, interpreter, true)

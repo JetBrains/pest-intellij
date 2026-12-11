@@ -1,3 +1,4 @@
+@file:ApiStatus.Internal
 package com.pestphp.pest
 
 import com.intellij.psi.PsiElement
@@ -14,6 +15,7 @@ import com.jetbrains.php.lang.psi.elements.PhpPsiElement
 import com.jetbrains.php.lang.psi.elements.Statement
 import com.jetbrains.php.lang.psi.elements.impl.FunctionReferenceImpl
 import com.jetbrains.php.lang.psi.resolve.types.PhpType
+import org.jetbrains.annotations.ApiStatus
 
 val PEST_CALL_TYPES: PhpType = PhpType.from(
     "\\Pest\\PendingCalls\\TestCall", // `it`, `test`, `to do`, `arch` — Pest >= 2.x

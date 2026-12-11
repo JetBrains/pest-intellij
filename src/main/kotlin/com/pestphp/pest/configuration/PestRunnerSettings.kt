@@ -4,6 +4,7 @@ import com.intellij.util.xmlb.annotations.Attribute
 import com.intellij.util.xmlb.annotations.Tag
 import com.jetbrains.php.phpunit.coverage.PhpUnitCoverageEngine.CoverageEngine
 import com.jetbrains.php.testFramework.run.PhpTestRunnerSettings
+import org.jetbrains.annotations.ApiStatus
 
 @Tag("PestRunner")
 class PestRunnerSettings : PhpTestRunnerSettings() {
@@ -12,7 +13,9 @@ class PestRunnerSettings : PhpTestRunnerSettings() {
     @Attribute("parallel_testing_enabled")
     var parallelTestingEnabled: Boolean = false
 
+    @ApiStatus.Internal
     companion object {
+        @ApiStatus.Internal
         @JvmStatic
         fun fromPhpTestRunnerSettings(settings: PhpTestRunnerSettings): PestRunnerSettings {
             val pestSettings = PestRunnerSettings()

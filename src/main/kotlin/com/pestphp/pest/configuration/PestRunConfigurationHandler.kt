@@ -7,7 +7,9 @@ import com.jetbrains.php.testFramework.run.PhpTestRunConfigurationHandler
 import com.pestphp.pest.PestBundle
 import com.pestphp.pest.PestTestId
 import com.pestphp.pest.toPestTestRegex
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 class PestRunConfigurationHandler : PhpTestRunConfigurationHandler {
     var rootPath: String? = null
 

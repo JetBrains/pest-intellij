@@ -5,11 +5,13 @@ import com.intellij.openapi.project.Project
 import com.jetbrains.php.PhpTestFrameworkVersionDetector
 import com.jetbrains.php.config.interpreters.PhpInterpreter
 import com.pestphp.pest.PestBundle
+import org.jetbrains.annotations.ApiStatus
 import org.jetbrains.annotations.Nls
 
 private val VERSION_REGEX = Regex("(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)")
 private val VERSION_OPTIONS = arrayOf("--version", "--colors=never")
 
+@ApiStatus.Internal
 class PestVersionDetector : PhpTestFrameworkVersionDetector<String>() {
     override fun getPresentableName(): @Nls String {
         return PestBundle.message("FRAMEWORK_NAME")

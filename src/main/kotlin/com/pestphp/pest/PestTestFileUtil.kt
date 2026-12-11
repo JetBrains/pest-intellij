@@ -1,3 +1,4 @@
+@file:ApiStatus.Internal
 package com.pestphp.pest
 
 import com.intellij.openapi.util.Key
@@ -18,6 +19,7 @@ import com.jetbrains.php.lang.psi.elements.ParameterList
 import com.jetbrains.php.lang.psi.elements.Variable
 import com.jetbrains.php.lang.psi.elements.impl.FunctionReferenceImpl
 import com.jetbrains.php.lang.psi.resolve.types.PhpType
+import org.jetbrains.annotations.ApiStatus
 
 val CONFIGURATION_FUNCTIONS = listOf("pest", "uses")
 val CONFIGURATION_METHODS = listOf("use", "uses", "extend", "extends")

@@ -1,3 +1,4 @@
+@file:ApiStatus.Internal
 package com.pestphp.pest.goto
 
 import com.intellij.codeInsight.navigation.actions.GotoDeclarationHandler

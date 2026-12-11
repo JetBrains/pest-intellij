@@ -1,0 +1,58 @@
+f:com.pestphp.pest.PestFrameworkType
+- com.jetbrains.php.testFramework.PhpTestFrameworkType
+- <init>():V
+- getDecorator():com.jetbrains.php.testFramework.PhpTestFrameworkFormDecorator
+- getDescriptor():com.jetbrains.php.testFramework.PhpTestDescriptor
+- getDisplayName():java.lang.String
+- getID():java.lang.String
+- getIcon():javax.swing.Icon
+f:com.pestphp.pest.PestFrameworkTypeKt
+- sf:getPEST_FRAMEWORK_TYPE():com.jetbrains.php.testFramework.PhpTestFrameworkType
+f:com.pestphp.pest.PestIcons
+- sf:Config:javax.swing.Icon
+- sf:Dataset:javax.swing.Icon
+- sf:File:javax.swing.Icon
+- sf:Logo:javax.swing.Icon
+- sf:Run:javax.swing.Icon
+- sf:RunWithMutate:javax.swing.Icon
+- <init>():V
+f:com.pestphp.pest.PestIcons$METAINF
+- sf:PluginIcon:javax.swing.Icon
+- <init>():V
+f:com.pestphp.pest.configuration.PestRunConfiguration
+- com.pestphp.pest.configuration.PhpTestRunConfiguration
+- com.jetbrains.php.run.PhpAsyncRunConfiguration
+- <init>(com.intellij.openapi.project.Project,com.intellij.execution.configurations.ConfigurationFactory):V
+- f:checkAndGetState(com.intellij.execution.runners.ExecutionEnvironment,com.jetbrains.php.config.commandLine.PhpCommandSettings):com.intellij.execution.configurations.RunProfileState
+- createCommand(com.jetbrains.php.config.interpreters.PhpInterpreter,java.util.Map,java.util.List,Z):com.jetbrains.php.config.commandLine.PhpCommandSettings
+- createTestConsoleProperties(com.intellij.execution.Executor):com.intellij.execution.testframework.sm.runner.SMTRunnerConsoleProperties
+- getActionName():java.lang.String
+- getConfigurationEditor():com.intellij.openapi.options.SettingsEditor
+- f:getPestSettings():com.pestphp.pest.configuration.PestRunConfigurationSettings
+- suggestedName():java.lang.String
+c:com.pestphp.pest.configuration.PestRunConfigurationSettings
+- com.jetbrains.php.testFramework.run.PhpTestRunConfigurationSettings
+- <init>():V
+- p:createDefault():com.pestphp.pest.configuration.PestRunnerSettings
+- getPestRunnerSettings():com.pestphp.pest.configuration.PestRunnerSettings
+- getRunnerSettings():com.jetbrains.php.testFramework.run.PhpTestRunnerSettings
+- setPestRunnerSettings(com.pestphp.pest.configuration.PestRunnerSettings):V
+f:com.pestphp.pest.configuration.PestRunConfigurationType
+- com.intellij.execution.configurations.SimpleConfigurationType
+- com.intellij.openapi.project.DumbAware
+- createTemplateConfiguration(com.intellij.openapi.project.Project):com.intellij.execution.configurations.RunConfiguration
+f:com.pestphp.pest.configuration.PestRunConfigurationTypeKt
+- sf:getPEST_RUN_CONFIGURATION_TYPE():com.pestphp.pest.configuration.PestRunConfigurationType
+f:com.pestphp.pest.configuration.PestRunnerSettings
+- com.jetbrains.php.testFramework.run.PhpTestRunnerSettings
+- <init>():V
+- equals(java.lang.Object):Z
+- f:getCoverageEngine():com.jetbrains.php.phpunit.coverage.PhpUnitCoverageEngine$CoverageEngine
+- f:getParallelTestingEnabled():Z
+- hashCode():I
+- f:setCoverageEngine(com.jetbrains.php.phpunit.coverage.PhpUnitCoverageEngine$CoverageEngine):V
+- f:setParallelTestingEnabled(Z):V
+a:com.pestphp.pest.configuration.PhpTestRunConfiguration
+- com.jetbrains.php.testFramework.run.PhpTestRunConfiguration
+- p:<init>(com.intellij.openapi.project.Project,com.intellij.execution.configurations.ConfigurationFactory,java.lang.String,com.jetbrains.php.testFramework.PhpTestFrameworkType,com.jetbrains.php.testFramework.run.PhpTestRunnerSettingsValidator,com.jetbrains.php.testFramework.run.PhpTestRunConfigurationHandler,com.jetbrains.php.PhpTestFrameworkVersionDetector):V
+- setBeforeRunTasks(java.util.List):V

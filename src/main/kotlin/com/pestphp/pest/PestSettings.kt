@@ -10,7 +10,9 @@ import com.intellij.openapi.vfs.VirtualFile
 import com.intellij.util.xmlb.XmlSerializerUtil
 import com.pestphp.pest.parser.PestConfigurationFile
 import com.pestphp.pest.parser.PestConfigurationFileParser
+import org.jetbrains.annotations.ApiStatus
 
+@ApiStatus.Internal
 @Service(Service.Level.PROJECT)
 @State(name = "PestSettings", storages = [Storage("pest.xml")])
 class PestSettings : PersistentStateComponent<PestSettings> {

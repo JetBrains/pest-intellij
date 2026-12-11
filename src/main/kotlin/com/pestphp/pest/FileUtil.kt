@@ -1,7 +1,9 @@
+@file:ApiStatus.Internal
 package com.pestphp.pest
 
 import com.intellij.psi.PsiFile
 import com.intellij.testFramework.LightVirtualFile
+import org.jetbrains.annotations.ApiStatus
 
 /**
  * Takes care of getting the path of a file even if it's a light file.

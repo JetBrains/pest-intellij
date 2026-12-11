@@ -16,6 +16,7 @@ import com.pestphp.pest.features.parallel.convertRuntimeTestNameToRealTestName
 import com.pestphp.pest.getPestTestName
 import com.pestphp.pest.getPestTests
 import com.pestphp.pest.runner.LocationInfo
+import org.jetbrains.annotations.ApiStatus
 import java.io.File
 
 private const val PARALLEL_EXECUTION_URL_MARKER = "eval()'d code::"
@@ -23,6 +24,7 @@ private const val PARALLEL_EXECUTION_URL_MARKER = "eval()'d code::"
 /**
  * Adds support for goto test from test results.
  */
+@ApiStatus.Internal
 class PestLocationProvider(
     val pathMapper: PhpPathMapper,
     private val project: Project,

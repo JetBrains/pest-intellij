@@ -1,3 +1,4 @@
+@file:ApiStatus.Internal
 package com.pestphp.pest
 
 import com.intellij.openapi.project.Project
@@ -19,6 +20,7 @@ import com.jetbrains.php.lang.psi.elements.Statement
 import com.jetbrains.php.phpunit.PhpUnitUtil
 import com.jetbrains.php.testFramework.PhpTestFrameworkSettingsManager
 import com.pestphp.pest.indexers.key
+import org.jetbrains.annotations.ApiStatus
 
 val PEST_TEST_FILE_KEY = Key<CachedValue<Boolean>>("isPestTestFile")
 val PEST_TEST_FILE_SMART_KEY = Key<CachedValue<Boolean>>("smart isPestTestFile")

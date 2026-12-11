@@ -1,3 +1,4 @@
+@file:ApiStatus.Internal
 package com.pestphp.pest
 
 import com.intellij.psi.PsiElement
@@ -18,6 +19,7 @@ import com.jetbrains.php.lang.psi.elements.StringLiteralExpression
 import com.jetbrains.php.lang.psi.elements.impl.FunctionReferenceImpl
 import com.jetbrains.php.util.pathmapper.PhpPathMapper
 import com.pestphp.pest.runner.getLocationUrl
+import org.jetbrains.annotations.ApiStatus
 import java.util.Locale
 
 internal fun FunctionReferenceImpl.archTestName(): String? =
