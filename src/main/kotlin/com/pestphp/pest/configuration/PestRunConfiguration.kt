@@ -37,6 +37,7 @@ import com.pestphp.pest.PestIcons
 import com.pestphp.pest.PestTestId
 import com.pestphp.pest.features.parallel.addParallelArguments
 import com.pestphp.pest.features.parallel.createPestParallelDurationListener
+import com.pestphp.pest.features.parallel.removeTeamCityOptionForLegacyArguments
 import com.pestphp.pest.getPestTestName
 import com.pestphp.pest.getPestTests
 import com.pestphp.pest.PEST_FRAMEWORK_TYPE
@@ -191,6 +192,7 @@ class PestRunConfiguration(project: Project, factory: ConfigurationFactory) : Ph
         PestRunConfigurationHandler.instance.rootPath = getConfigurationFileRootPath()
         return super.createCommand(interpreter, env, arguments, withDebugger).apply {
             addParallelArguments(this@PestRunConfiguration, this)
+            removeTeamCityOptionForLegacyArguments(this)
         }
     }
 

@@ -31,8 +31,10 @@ import com.pestphp.pest.configuration.PestVersionDetector
 import com.pestphp.pest.PEST_FRAMEWORK_TYPE
 import com.pestphp.pest.statistics.PestUsagesCollector
 import org.jetbrains.annotations.ApiStatus
+import java.util.Collections
 
-private val PEST_PARALLEL_ARGUMENTS_LEGACY = listOf("--parallel", "--log-teamcity", "php://stdout")
+private val PEST_PARALLEL_ARGUMENTS_LEGACY = listOf("--parallel", "--log-teamcity", "php://stdout", "--no-progress")
+private const val TEAMCITY_OPTION = "--teamcity"
 private val PEST_PARALLEL_ARGUMENTS = listOf("--parallel")
 private val PEST_PARALLEL_VIA_PARATEST_FROM_VERSION = Version(4, 6, 0)
 
@@ -140,6 +142,17 @@ fun addParallelArguments(runConfiguration: PestRunConfiguration, command: PhpCom
     if (executeInParallel(runConfiguration)) {
         PestUsagesCollector.logParallelTestExecution(runConfiguration.project)
         command.addArguments(getPestParallelArguments(runConfiguration))
+    }
+}
+
+/**
+ * Drops `--teamcity` from a [command] that writes the TeamCity log to stdout: Pest 4.5.0 and newer forward it to ParaTest,
+ * which then prints every message a second time.
+ */
+@ApiStatus.Internal
+fun removeTeamCityOptionForLegacyArguments(command: PhpCommandSettings) {
+    if (Collections.indexOfSubList(command.arguments, PEST_PARALLEL_ARGUMENTS_LEGACY) >= 0) {
+        command.arguments.removeAll { it == TEAMCITY_OPTION }
     }
 }
 

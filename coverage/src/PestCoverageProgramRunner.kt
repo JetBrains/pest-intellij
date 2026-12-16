@@ -13,6 +13,7 @@ import com.jetbrains.php.run.PhpConfigurationOption
 import com.jetbrains.php.run.PhpRunConfigurationHolder
 import com.pestphp.pest.configuration.PestRunConfiguration
 import com.pestphp.pest.features.parallel.addParallelArguments
+import com.pestphp.pest.features.parallel.removeTeamCityOptionForLegacyArguments
 
 open class PestCoverageProgramRunner : PhpCoverageProgramRunner() {
     companion object {
@@ -71,6 +72,7 @@ open class PestCoverageProgramRunner : PhpCoverageProgramRunner() {
         }
         command.addConfigurationOptions(options)
         addParallelArguments(runConfiguration, command)
+        removeTeamCityOptionForLegacyArguments(command)
         setAdditionalMapping(localCoverage, targetCoverage, command)
 
         return command
