@@ -33,7 +33,7 @@ import com.pestphp.pest.statistics.PestUsagesCollector
 import org.jetbrains.annotations.ApiStatus
 import java.util.Collections
 
-private val PEST_PARALLEL_ARGUMENTS_LEGACY = listOf("--parallel", "--log-teamcity", "php://stdout", "--no-progress")
+private val PEST_PARALLEL_ARGUMENTS_LEGACY = listOf("--parallel", "--log-teamcity", "php://stdout")
 private const val TEAMCITY_OPTION = "--teamcity"
 private val PEST_PARALLEL_ARGUMENTS = listOf("--parallel")
 private val PEST_PARALLEL_VIA_PARATEST_FROM_VERSION = Version(4, 6, 0)
