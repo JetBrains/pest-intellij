@@ -77,7 +77,7 @@ class PestRunConfigurationTest {
         configuration.pestSettings.pestRunnerSettings.parallelTestingEnabled = true
         val command = configuration.createCommand(configuration.interpreter!!, mutableMapOf(), mutableListOf(), false)
 
-        val expectedCommand = "randomPath --teamcity ${configuredFilePath()} --parallel --log-teamcity php://stdout"
+        val expectedCommand = "randomPath ${configuredFilePath()} --parallel --log-teamcity php://stdout --no-progress"
         assertEquals(expectedCommand, command.createGeneralCommandLine().parametersList.list.joinToString(" "))
     }
 

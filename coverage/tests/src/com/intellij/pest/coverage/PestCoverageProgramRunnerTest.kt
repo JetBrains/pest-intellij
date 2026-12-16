@@ -123,7 +123,7 @@ class PestCoverageProgramRunnerTest {
 
         val pestCoverageCommandSettings = PestCoverageProgramRunner().createPestCoverageCommand(configuration, configuration.interpreter!!, emptyList(), "", "")
 
-        val expected = "-dxdebug.coverage_enable=1 -dxdebug.mode=coverage randomPath --teamcity ${configuredFilePath()} --parallel --log-teamcity php://stdout"
+        val expected = "-dxdebug.coverage_enable=1 -dxdebug.mode=coverage randomPath ${configuredFilePath()} --parallel --log-teamcity php://stdout --no-progress"
         assertEquals(expected, pestCoverageCommandSettings.createGeneralCommandLine().parametersList.list.joinToString(" "))
     }
 

@@ -96,7 +96,7 @@ class PestParallelProgramRunnerTest {
 
         val pestParallelCommandSettings = createPestParallelCommand(configuration)
 
-        val expected = "randomPath --teamcity --parallel --log-teamcity php://stdout ${configuredFilePath()}"
+        val expected = "randomPath --parallel --log-teamcity php://stdout --no-progress ${configuredFilePath()}"
         assertEquals(expected, pestParallelCommandSettings.createGeneralCommandLine().parametersList.list.joinToString(" "))
     }
 
@@ -107,7 +107,7 @@ class PestParallelProgramRunnerTest {
 
         val pestParallelCommandSettings = createPestParallelCommand(configuration)
 
-        val expected = "randomPath --teamcity --parallel --log-teamcity php://stdout ${configuredFilePath()}"
+        val expected = "randomPath --parallel --log-teamcity php://stdout --no-progress ${configuredFilePath()}"
         assertEquals(
             expected,
             pestParallelCommandSettings.createGeneralCommandLine().parametersList.list
@@ -122,7 +122,7 @@ class PestParallelProgramRunnerTest {
         val configuration = createConfiguration(testElement)
         val pestParallelCommandSettings = createPestParallelCommand(configuration)
 
-        val expected = "randomPath --teamcity --parallel --log-teamcity php://stdout ${configuredFilePath().substringBeforeLast('/')}"
+        val expected = "randomPath --parallel --log-teamcity php://stdout --no-progress ${configuredFilePath().substringBeforeLast('/')}"
         assertEquals(expected, pestParallelCommandSettings.createGeneralCommandLine().parametersList.list.joinToString(" "))
     }
 
@@ -140,7 +140,7 @@ class PestParallelProgramRunnerTest {
         every { mockDetector.getVersion(any(), any(), any()) } returns "4.5.0"
         val configuration = createConfiguration(myFixture.file)
 
-        val expected = "randomPath --teamcity --parallel --log-teamcity php://stdout ${configuredFilePath()}"
+        val expected = "randomPath --parallel --log-teamcity php://stdout --no-progress ${configuredFilePath()}"
         assertEquals(expected, createPestParallelCommand(configuration).createGeneralCommandLine().parametersList.list.joinToString(" "))
     }
 
